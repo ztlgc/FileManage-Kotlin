@@ -88,10 +88,6 @@ fun HomeScreen(
                         IconButton(onClick = { viewModel.navigateUp() }) {
                             Icon(Icons.Default.ArrowBack, contentDescription = "返回")
                         }
-                    } else {
-                        IconButton(onClick = onNavigateToSettings) {
-                            Icon(Icons.Default.Settings, contentDescription = "设置")
-                        }
                     }
                 },
                 actions = {

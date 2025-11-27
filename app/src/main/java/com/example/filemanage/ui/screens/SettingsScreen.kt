@@ -38,7 +38,6 @@ fun SettingsScreen(
     val context = LocalContext.current
     val fmViewModel: FileManagerViewModel = viewModel()
     var hasStoragePermission by remember { mutableStateOf(checkStoragePermission()) }
-    var isDarkMode by remember { mutableStateOf(true) }
 
     // 权限请求启动器
     val permissionLauncher = rememberLauncherForActivityResult(
@@ -147,52 +146,9 @@ fun SettingsScreen(
                 }
             }
 
-            // 默认筛选和排序
-            item {
-                SettingsSection(title = "默认筛选和排序") {
-                    SettingsItem(
-                        icon = Icons.Default.Straighten,
-                        title = "默认文件大小阈值",
-                        subtitle = "10 MB",
-                        onClick = { /* TODO: 设置阈值 */ }
-                    )
-                    HorizontalDivider()
-                    
-                    SettingsItem(
-                        icon = Icons.Default.Sort,
-                        title = "默认排序方式",
-                        subtitle = "按时间降序",
-                        onClick = { /* TODO: 选择排序 */ }
-                    )
-                }
-            }
 
-            // 应用设置部分
-            item {
-                SettingsSection(title = "应用设置") {
-                    SettingsItemWithSwitch(
-                        icon = Icons.Default.DarkMode,
-                        title = "深色模式",
-                        checked = isDarkMode,
-                        onCheckedChange = { isDarkMode = it }
-                    )
-                    HorizontalDivider()
-                    
-                    SettingsItem(
-                        icon = Icons.Default.Notifications,
-                        title = "通知设置",
-                        onClick = { /* TODO: 通知设置 */ }
-                    )
-                    HorizontalDivider()
-                    
-                    SettingsItem(
-                        icon = Icons.Default.CleaningServices,
-                        title = "清理缓存",
-                        subtitle = "58 MB",
-                        onClick = { /* TODO: 清理缓存 */ }
-                    )
-                }
-            }
+
+
 
             // 关于部分
             item {
