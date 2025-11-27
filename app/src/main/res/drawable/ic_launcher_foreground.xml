@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- 文件夹主体 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,38 L46,38 L50,32 L76,32 C78.2,32 80,33.8 80,36 L80,72 C80,74.2 78.2,76 76,76 L32,76 C29.8,76 28,74.2 28,72 L28,42 C28,39.8 29.8,38 32,38 Z" />
+    
+    <!-- 文件夹顶部装饰 -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M32,38 L46,38 L50,32 L76,32 C78.2,32 80,33.8 80,36 L80,44 L28,44 L28,42 C28,39.8 29.8,38 32,38 Z" />
+    
+    <!-- 文件组织线条 - 上 -->
+    <path
+        android:fillColor="#135bec"
+        android:pathData="M38,52 L70,52 
+                         M38,52 L38,54 
+                         M70,52 L70,54
+                         M38,54 L70,54" 
+        android:strokeWidth="1.5"
+        android:strokeColor="#135bec"
+        android:strokeLineCap="round"/>
+    
+    <!-- 文件组织线条 - 中 -->
+    <path
+        android:fillColor="#135bec"
+        android:pathData="M38,59 L62,59 
+                         M38,59 L38,61 
+                         M62,59 L62,61
+                         M38,61 L62,61" 
+        android:strokeWidth="1.5"
+        android:strokeColor="#135bec"
+        android:strokeLineCap="round"/>
+    
+    <!-- 文件组织线条 - 下 -->
+    <path
+        android:fillColor="#135bec"
+        android:pathData="M38,66 L65,66 
+                         M38,66 L38,68 
+                         M65,66 L65,68
+                         M38,68 L65,68" 
+        android:strokeWidth="1.5"
+        android:strokeColor="#135bec"
+        android:strokeLineCap="round"/>
+</vector>
